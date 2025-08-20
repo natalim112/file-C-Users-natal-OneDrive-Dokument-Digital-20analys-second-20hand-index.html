@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Second Hand Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Second Hand Shop</h1>
+    <nav>
+      <a href="#">Hem</a>
+      <a href="#">Produkter</a>
+      <a href="#">Kontakt</a>
+      <a href="#" id="cart-link">Kundvagn (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Produkter</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Tröja">
+        <h3>Stickad tröja</h3>
+        <p>200 kr</p>
+        <button onclick="addToCart('Stickad tröja')">Lägg i kundvagn</button>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Jeans">
+        <h3>Vintage Jeans</h3>
+        <p>300 kr</p>
+        <button onclick="addToCart('Vintage Jeans')">Lägg i kundvagn</button>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Jacka">
+        <h3>Läderjacka</h3>
+        <p>500 kr</p>
+        <button onclick="addToCart('Läderjacka')">Lägg i kundvagn</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Second Hand Shop</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
